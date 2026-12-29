@@ -1,73 +1,63 @@
-# IgniteTOCE-ECell-
+# TOCE-VentureHub (IgniteTOCE-ECell)
 
-# 🚀 TOCE-VentureHub: Entrepreneurship Cell (E-Cell) Official Web Portal
+The web portal for the Entrepreneurship Cell (E-Cell) of The Oxford
+College of Engineering (TOCE), Bengaluru — a single-page site showcasing
+the cell's events, team, and startup activities to students.
 
-**TOCE-VentureHub** is a modern, responsive web platform built for the **Entrepreneurship Cell (E-Cell)** of **The Oxford College of Engineering (TOCE), Bangalore**. Designed to foster startup culture and student innovation on campus, it serves as a central digital hub for entrepreneurship events, startup incubation, speaker sessions, workshops, and team leadership.
+## What's on the site
 
----
+- **Hero** — introduction to the E-Cell
+- **About** — what the cell does and why it exists
+- **Events** — bootcamps, ideation challenges, pitch competitions, and
+  speaker sessions
+- **Team** — student coordinators and core committee
+- **Contact** — how to reach the cell
 
-## 📖 Project Overview
+Animations use Framer Motion with scroll-triggered reveals
+(`react-intersection-observer`), and Swiper powers carousels.
 
-### Purpose
-Student entrepreneurship cells need a fast, engaging digital presence to connect aspiring student founders with mentors, investors, hackathons, and campus startup initiatives.
+## Tech stack
 
-### What It Delivers
-* **Event & Hackathon Showcase:** Highlights upcoming startup bootcamps, ideation challenges, pitch competitions, and past flagship E-Cell events.
-* **Startup & Incubation Resources:** Guides student innovators through ideation, prototyping, mentorship, and campus incubation support.
-* **Leadership & Team Directory:** Showcases student coordinators, faculty advisors, and core committee members driving E-Cell initiatives.
-* **Responsive Modern UI:** Mobile-first, high-performance interface styled with utility-first CSS for seamless access across smartphones and desktops.
+- **Framework:** React 18 + TypeScript, built with Vite
+- **Styling:** Tailwind CSS 3 + PostCSS
+- **Animation:** Framer Motion, Swiper
+- **Icons:** lucide-react
+- **Linting:** ESLint 9 (flat config)
 
----
+## Running it
 
-## 🛠️ Tech Stack
+The app lives in the `TOCE_ECELL-ecell/` folder.
 
-* **Frontend Framework:** React.js with TypeScript (`TSX`)
-* **Build Tool & Dev Server:** Vite (`vite.config.ts`)
-* **Styling:** Tailwind CSS & PostCSS (`tailwind.config.js`, `postcss.config.js`)
-* **Code Quality:** ESLint (`eslint.config.js`)
-* **Deployment:** Vercel / GitHub Pages
+```bash
+cd TOCE_ECELL-ecell
+npm install
+npm run dev      # start the Vite dev server
+npm run build    # production build
+npm run lint     # ESLint
+```
 
----
+Requires Node.js 18+.
 
-## 📂 Project Structure
+## Project structure
 
 ```text
-TOCE-VentureHub/
- ├── src/                     # React components, pages, assets, and TypeScript logic
- ├── index.html               # Application HTML entry point
- ├── package.json             # Project dependencies and npm scripts
- ├── tailwind.config.js       # Tailwind CSS theme and styling configuration
- ├── postcss.config.js        # PostCSS configuration
- ├── tsconfig.json            # TypeScript compiler configuration
- ├── vite.config.ts           # Vite bundler and dev server settings
- └── README.md                # Project documentation
+TOCE_ECELL-ecell/
+├── src/
+│   ├── App.tsx            # Page composition
+│   └── components/        # Navbar, Hero, About, Events,
+│                          # Team, Contact, Footer
+├── index.html
+├── tailwind.config.js
+└── vite.config.ts
 ```
 
----
+## Honest limitations
 
-## 🚀 Installation & Local Setup
+- Content (events, team members) is hard-coded in the components; there
+  is no CMS or backend.
+- This is a student-built site for a college cell, maintained as a
+  portfolio project.
 
-### Prerequisites
-* **Node.js** (`v18+` recommended) and **npm**
+## Author
 
-### Step-by-Step Guide
-```bash
-# 1. Clone the repository
-git clone https://github.com
-cd TOCE-VentureHub
-
-# 2. Install dependencies
-npm install
-
-# 3. Start the local development server
-npm run dev
-```
-Open your browser and visit the local URL shown in the terminal (typically `http://localhost:5173`).
-
-### Build for Production
-```bash
-npm run build
-```
-
----
-
+K L Nithin — [github.com/Vinsmoke473](https://github.com/Vinsmoke473)
